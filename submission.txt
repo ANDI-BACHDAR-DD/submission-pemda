@@ -1,0 +1,14 @@
+# Cara Menjalankan ETL Pipeline
+python3 main.py
+
+# Menjalankan Unit Test pada folder tests
+python3 -m pytest tests
+
+# Menjalankan Test Coverage pada folder tests
+coverage run -m pytest tests
+coverage report
+
+# Catatan:
+# - File CSV hasil ETL akan disimpan dengan nama 'products.csv'.
+# - Pastikan virtual environment aktif sebelum menjalankan perintah di atas.
+# - Virtual environment tidak termasuk dalam berkas ZIP submission.
